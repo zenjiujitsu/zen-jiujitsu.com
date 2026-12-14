@@ -125,6 +125,11 @@ body{font-family:'Manrope',sans-serif;background:#fff;color:#0a0a0a;line-height:
 .age-schedule li{font-size:13px;color:var(--muted);padding:7px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:10px}
 .age-schedule li:last-child{border:none}
 .age-schedule li b{color:var(--ink);font-weight:700}
+.age-trial{display:inline-flex;align-items:center;margin-top:16px;font-family:'Archivo',sans-serif;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+.age-trial:hover{color:var(--gold)}
+.trial-alt{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.trial-alt:hover{color:var(--gold)}
+.price-dark .trial-alt,#contact .trial-alt{color:var(--gold-light)}
 .youth-values{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:60px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
 .youth-val{padding:32px 28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .youth-val:nth-child(2n){border-right:none}
@@ -317,7 +322,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
       </h1>
       <p class="hero-sub">Brazilian Jiu-Jitsu for adults and kids — plus the only outdoor bathhouse on Long Island: cold plunge, infrared sauna, and hot tub. Join for the mats, the recovery, or both. Get stronger, calmer, and more resilient in the heart of Huntington Village.</p>
       <div class="hero-actions" style="margin-bottom:16px;">
-        <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/book-online">Try a Free Class →</a>
+        <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/">Try a Free Class →</a>
         <a class="btn btn-outline-white" href="https://book.zen-jiujitsu.com/trials">Try the Bathhouse →</a>
       </div>
       <p style="font-size:12.5px;color:rgba(255,255,255,.6);letter-spacing:.02em;margin-bottom:46px;">First class free · Memberships for Jiu-Jitsu, Jiu-Jitsu + bathhouse, or bathhouse only · No long-term contracts</p>
@@ -387,9 +392,10 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
         <p class="section-body fade-up d1">Jiu-Jitsu forces you to solve problems under pressure, breathe when it's hard, and stay calm when instinct says panic. That discipline doesn't stay on the mat. It carries into your work, your relationships, and every challenge you face. You become someone who doesn't quit.</p>
         <p class="section-body fade-up d2" style="margin-top:14px;">Whether you've never trained a day in your life or you're coming back after years away, you're welcome here. Gi, No-Gi, leg locks, wrestling, and strength & conditioning, built into a complete system. One of Long Island's most complete martial arts programs, right in Huntington Village.</p>
         <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;" class="fade-up d3">
-          <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/book-online">Try a Free Class →</a>
+          <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/service-page/adult-jiu-jitsu-trial-class">Try a Free Class →</a>
           <a class="btn btn-outline" href="#schedule">View Schedule</a>
         </div>
+        <a class="trial-alt fade-up d3" href="https://book.zen-jiujitsu.com/trials">Two-week trial →</a>
       </div>
       <div class="fade-right">
         <div class="tall-img"><img src="https://zenjiujitsu.github.io/zen-jiujitsu.com/ZJJ-Class-008.webp" alt="Adult BJJ class Huntington NY" loading="lazy" style="object-position:left center;"/></div>
@@ -426,6 +432,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
             <li><b>Thu</b><span>4:00 PM</span></li>
             <li><b>Sat</b><span>9:30 AM</span></li>
           </ul>
+          <a class="age-trial" href="https://book.zen-jiujitsu.com/service-page/3-4-year-old-jiu-jitsu-trial-class">Book a free class →</a>
         </div>
       </div>
       <div class="age-card fade-up d2">
@@ -440,6 +447,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
             <li><b>Sat</b><span>10:30 AM · No-Gi</span></li>
             <li><b>Sun</b><span>10:30 AM · Gi</span></li>
           </ul>
+          <a class="age-trial" href="https://book.zen-jiujitsu.com/service-page/5-6-year-old-jiu-jitsu-trial-class">Book a free class →</a>
         </div>
       </div>
       <div class="age-card fade-up d3">
@@ -454,6 +462,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
             <li><b>Sat</b><span>11:30 AM · No-Gi</span></li>
             <li><b>Sun</b><span>11:30 AM · Gi</span></li>
           </ul>
+          <a class="age-trial" href="https://book.zen-jiujitsu.com/service-page/7-12-year-old-jiu-jitsu-trial-class">Book a free class →</a>
         </div>
       </div>
     </div>
@@ -464,8 +473,9 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
       <div class="youth-val"><div class="youth-val-num">/ 04</div><h4>A Room That Welcomes Them</h4><p>Our coaches are patient, energetic, and genuinely love teaching kids. The environment is safe, structured, and full of enthusiasm.</p></div>
     </div>
     <div style="text-align:center;margin-top:44px;" class="fade-up">
-      <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/book-online">Book a Free Youth Class →</a>
+      <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/">Book a Free Youth Class →</a>
       <p style="font-size:13px;color:var(--muted);margin-top:12px;font-style:italic;">First class free</p>
+      <a class="trial-alt" href="https://book.zen-jiujitsu.com/trials">Two-week trial →</a>
     </div>
   </div>
 </section>
@@ -660,8 +670,9 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
           <li style="color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.1);">Bathhouse access included in higher tiers</li>
           <li style="color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.1);">No long-term contracts</li>
         </ul>
-        <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/book-online">Try a Free Class First →</a>
+        <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/">Try a Free Class First →</a>
         <p style="font-size:11px;color:rgba(255,255,255,.35);margin-top:10px;font-style:italic;text-align:center;">We'll find the right plan together after your trial</p>
+        <a class="trial-alt" style="text-align:center;align-self:center;" href="https://book.zen-jiujitsu.com/trials">Two-week trial →</a>
       </div>
     </div>
     <div style="margin-top:56px;margin-bottom:16px;" class="fade-up">
@@ -837,10 +848,11 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
     <span class="label eyebrow">/ 08 · Get Started</span>
     <h2 class="display section-title fade-up" style="color:#fff;max-width:820px;margin:0 auto 36px;">Stronger body. Sharper mind.<br/><span style="font-family:'Bebas Neue',sans-serif;background:#d4af37;color:#0a0a0a;padding:4px 16px;display:inline-block;margin-top:8px;">Master Every Moment.</span></h2>
     <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;" class="fade-up">
-      <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/book-online">Try a Free Class →</a>
+      <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/">Try a Free Class →</a>
       <a class="btn btn-outline-white" href="#pricing">View Pricing</a>
     </div>
     <p style="font-size:13px;color:rgba(255,255,255,.45);margin-top:20px;font-style:italic;" class="fade-up">First class free</p>
+    <a class="trial-alt fade-up" href="https://book.zen-jiujitsu.com/trials">Two-week trial →</a>
     <div class="contact-grid fade-up">
       <div class="contact-item"><div class="ci-label">Location</div><h4>278 Main Street</h4><p>Huntington, NY 11743<br/>In the heart of Huntington Village</p><a href="https://maps.google.com/?q=278+Main+St+Huntington+NY+11743" style="display:inline-block;margin-top:10px;color:var(--gold);font-size:13px;font-weight:700;">Get Directions →</a></div>
       <div class="contact-item"><div class="ci-label">Contact</div><h4>Reach Out</h4><a href="tel:6318182223">(631) 818-2223</a><br/><a href="mailto:careteam@zen-jiujitsu.com">careteam@zen-jiujitsu.com</a></div>
