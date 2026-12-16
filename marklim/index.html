@@ -20,7 +20,8 @@ ul{margin:0;padding-left:1.1em}
 li{margin:4px 0}
 .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
 a.b{flex:1 1 200px;text-align:center;text-decoration:none;color:#111;background:var(--acc);font-weight:700;padding:13px 14px;border-radius:12px}
-a.b.alt{background:transparent;color:var(--tx);border:1px solid var(--acc)}
+button.b{font:inherit;cursor:pointer;flex:1 1 200px;padding:13px 14px;border-radius:12px;font-weight:700}
+a.b.alt,button.b.alt{background:transparent;color:var(--tx);border:1px solid var(--acc)}
 footer{margin-top:18px;color:var(--mut);font-size:.8rem;text-align:center}
 </style></head>
 <body><main>
@@ -34,14 +35,15 @@ footer{margin-top:18px;color:var(--mut);font-size:.8rem;text-align:center}
 <p>25+ years leading IT operations and service delivery. Ran managed services at scale, including a 180+ engineer organization, and led cybersecurity governance.</p></section>
 
 <section><h2>AI and automation</h2>
-<p>Builds AI automations and apps. Works daily on AI development and enablement, from lead follow up to booking to bookkeeping.</p></section>
+<p>Builds AI automations and apps that run real business processes. Works daily on AI development and enablement, using AI agents for operations as well as growth.</p></section>
 
 <section><h2>Business building</h2>
 <p>Took over OM and Zen Garden in 2024 and transitioned it into Z3N Zen Jiu Jitsu in 2025 in Huntington, NY. A multi service business: jiu jitsu and martial arts, fitness, and recovery with the Outdoor Bathhouse, now adding a beverage bar.</p>
 <ul>
 <li>Marketing: Meta ads</li>
 <li>Leads and sales: AI text and voice nurture that books trial classes</li>
-<li>Service: member operations and day to day running of the business</li>
+<li>Service: member onboarding, scheduling, and member communication</li>
+<li>Operations: AI agents that automate the back office, including bookkeeping, billing, reporting, and day to day processes</li>
 </ul></section>
 
 <section><h2>Open to</h2>
@@ -52,10 +54,17 @@ footer{margin-top:18px;color:var(--mut);font-size:.8rem;text-align:center}
 
 <section><h2>Connect</h2>
 <div class="btns">
-<a class="b" href="mailto:mark@zen-jiujitsu.com">Email Mark</a>
+<a class="b" href="mark-lim.vcf" download="Mark-Lim.vcf">Save contact</a>
+<button class="b alt" id="share" type="button">Share this page</button>
+<a class="b alt" href="mailto:mark@zen-jiujitsu.com">Email Mark</a>
 <a class="b alt" href="https://zen-jiujitsu.com">zen-jiujitsu.com</a>
 </div>
 <p style="margin-top:10px;color:var(--mut);font-size:.9rem">mark@zen-jiujitsu.com</p></section>
 
+<p style="margin-top:10px;color:var(--mut);font-size:.85rem">Tip: tap Save contact to keep this as a digital business card, or add this page to your home screen.</p>
 <footer>Epic Wealth Summit, Huntington, NY</footer>
-</main></body></html>
+</main>
+<script>
+document.getElementById('share').onclick=async function(){var u='https://zen-jiujitsu.com/marklim/';try{if(navigator.share){await navigator.share({title:'Mark Lim',text:'Mark Lim, Z3N Zen Jiu Jitsu',url:u});}else{await navigator.clipboard.writeText(u);this.textContent='Link copied';}}catch(e){}};
+</script>
+</body></html>
