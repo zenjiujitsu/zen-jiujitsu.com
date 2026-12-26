@@ -69,6 +69,7 @@ body{font-family:'Manrope',sans-serif;background:#fff;color:#0a0a0a;font-size:17
 .marquee-item .sep{opacity:.4}
 @keyframes march{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .benefits-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:40px}
 .benefit-item{padding:28px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .2s}
 .benefit-item:hover{background:var(--soft)}
@@ -214,7 +215,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
   .nav-links{display:none}.hamburger{display:block}
   .hero-inner,.two-col,.two-col-wide{grid-template-columns:1fr;gap:36px}
   .hero-img-wrap{display:block;max-width:480px;margin:0 auto}
-  .grid3{grid-template-columns:1fr}
+  .grid3,.grid2{grid-template-columns:1fr}
   .youth-values,.benefits-grid{grid-template-columns:1fr}
   .bath-benefits{grid-template-columns:1fr 1fr}
   .sch-grid{grid-template-columns:1fr}
