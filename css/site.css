@@ -268,8 +268,26 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
 .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .faq-list{max-width:860px}
 .faq-list .faq-item{border-bottom:1px solid var(--line)}
+.page-follow{margin-top:28px}
 .page-photo{border-radius:var(--radius);overflow:hidden;margin:28px 0}
 .page-photo img{width:100%;height:auto;display:block}
+@media(min-width:981px){
+  .page-main-adult,.page-main-bathhouse{display:grid;column-gap:48px;row-gap:20px;align-items:start}
+  .page-main-adult{grid-template-columns:minmax(0,1fr) min(440px,38%)}
+  .page-main-adult .lead{grid-column:1/-1;margin-bottom:8px}
+  .page-main-adult .card-grid{grid-column:1;grid-row:2;grid-template-columns:1fr;margin-top:0;align-self:stretch;display:flex;flex-direction:column}
+  .page-main-adult .info-card{flex:1}
+  .page-main-adult .page-photo{grid-column:2;grid-row:2;margin:0}
+  .page-main-adult>p:last-child{grid-column:1/-1}
+  .page-main-bathhouse{grid-template-columns:minmax(0,1fr) min(440px,38%)}
+  .page-main-bathhouse .lead{grid-column:1/-1}
+  .page-main-bathhouse .card-grid{grid-column:1;grid-row:2;grid-template-columns:1fr;margin-top:0}
+  .page-main-bathhouse>p:not(.lead){grid-column:1;grid-row:3}
+  .page-main-bathhouse .page-photo{grid-column:2;grid-row:2/4;margin:0;align-self:start}
+}
+@media(max-width:980px){
+  .page-photo{max-width:440px;margin-left:auto;margin-right:auto}
+}
 .hours-box{background:var(--ink);border-radius:var(--radius);overflow:hidden;max-width:560px}
 @media(max-width:980px){
   .card-grid{grid-template-columns:1fr}
