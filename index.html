@@ -35,26 +35,26 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Manrope',sans-serif;background:#fff;color:#0a0a0a;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{font-family:'Manrope',sans-serif;background:#fff;color:#0a0a0a;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 :root{--ink:#0a0a0a;--ink2:#1a1a1a;--muted:#666;--soft:#f8f8f6;--line:#e8e8e8;--gold:#d4af37;--gold-light:#f0d060;--gold-pale:#fdf8e8;--radius:10px}
 .display{font-family:'Archivo Black',sans-serif;letter-spacing:-0.03em;line-height:.95}
-.label{font-family:'Archivo',sans-serif;font-weight:700;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.label{font-family:'Archivo',sans-serif;font-weight:700;font-size:17px;letter-spacing:.2em;text-transform:uppercase}
 #nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,10,10,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
-.nav-inner{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:6px 28px}
-.nav-logo{display:flex;align-items:center;text-decoration:none}
+.nav-inner{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:nowrap;gap:16px;padding:6px 28px}
+.nav-logo{display:flex;align-items:center;flex-shrink:0;text-decoration:none}
 .nav-logo img{height:68px;width:auto;display:block;margin:-6px 0}
-.nav-links{display:flex;align-items:center;gap:24px}
-.nav-link{color:rgba(255,255,255,.75);text-decoration:none;font-size:13px;font-weight:600;transition:color .2s;cursor:pointer}
+.nav-links{display:flex;align-items:center;flex-wrap:nowrap;justify-content:flex-end;gap:10px 14px;min-width:0}
+.nav-link{color:rgba(255,255,255,.75);text-decoration:none;font-size:17px;font-weight:600;line-height:1.15;text-align:center;white-space:normal;transition:color .2s;cursor:pointer}
 .nav-link:hover,.nav-link.active-link{color:var(--gold)}
-.nav-cta{background:var(--gold);color:var(--ink);padding:10px 20px;border-radius:999px;font-family:'Archivo',sans-serif;font-weight:800;font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap;transition:all .2s}
+.nav-cta{background:var(--gold);color:var(--ink);padding:10px 20px;border-radius:999px;font-family:'Archivo',sans-serif;font-weight:800;font-size:17px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap;transition:all .2s}
 .nav-cta:hover{background:#fff;color:var(--ink);transform:translateY(-1px)}
 .hamburger{display:none;background:none;border:none;cursor:pointer;color:#fff;padding:4px}
 .mobile-menu{display:none;flex-direction:column;background:rgba(10,10,10,.98);border-top:1px solid rgba(255,255,255,.08);padding:8px 0}
 .mobile-menu.open{display:flex}
-.mob-link{padding:14px 28px;color:rgba(255,255,255,.8);font-size:14px;font-weight:600;text-decoration:none;cursor:pointer;border-bottom:1px solid rgba(255,255,255,.06);transition:color .2s}
+.mob-link{padding:14px 28px;color:rgba(255,255,255,.8);font-size:17px;font-weight:600;text-decoration:none;cursor:pointer;border-bottom:1px solid rgba(255,255,255,.06);transition:color .2s}
 .mob-link:hover{color:var(--gold)}
-.mob-cta{margin:12px 28px 8px;padding:13px;text-align:center;background:var(--gold);color:var(--ink);border-radius:999px;font-family:'Archivo',sans-serif;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;display:block}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-family:'Archivo',sans-serif;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:none;transition:all .2s;white-space:nowrap}
+.mob-cta{margin:12px 28px 8px;padding:13px;text-align:center;background:var(--gold);color:var(--ink);border-radius:999px;font-family:'Archivo',sans-serif;font-weight:800;font-size:17px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font-family:'Archivo',sans-serif;font-weight:800;font-size:17px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:none;transition:all .2s;white-space:normal;text-align:center;max-width:100%}
 .btn-gold{background:var(--gold);color:var(--ink)}
 .btn-gold:hover{background:#c9a227;transform:translateY(-2px);box-shadow:0 8px 24px rgba(212,175,55,.3)}
 .btn-dark{background:var(--ink);color:#fff}
@@ -91,12 +91,12 @@ body{font-family:'Manrope',sans-serif;background:#fff;color:#0a0a0a;line-height:
 .hero-stats{display:flex;gap:36px;padding-top:32px;border-top:1px solid rgba(255,255,255,.1)}
 .hero-stat .n{font-family:'Archivo Black',sans-serif;font-size:28px;color:#fff;line-height:1}
 .hero-stat .n span{color:var(--gold)}
-.hero-stat .l{font-size:11px;color:rgba(255,255,255,.5);margin-top:5px;letter-spacing:.08em;text-transform:uppercase}
+.hero-stat .l{font-size:17px;color:rgba(255,255,255,.5);margin-top:5px;letter-spacing:.08em;text-transform:uppercase}
 .hero-img-wrap{position:relative}
 .hero-img{aspect-ratio:4/5;border-radius:12px;overflow:hidden;border:1px solid rgba(212,175,55,.2)}
 .hero-img img{width:100%;height:100%;object-fit:cover;filter:contrast(1.05)}
 .hero-img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.5));border-radius:12px}
-.hero-tag{position:absolute;top:-16px;right:-16px;background:var(--gold);color:var(--ink);padding:14px 18px;border-radius:8px;font-family:'Archivo Black',sans-serif;font-size:13px;line-height:1.2;transform:rotate(3deg);box-shadow:0 12px 32px rgba(212,175,55,.25)}
+.hero-tag{position:absolute;top:-16px;right:-16px;background:var(--gold);color:var(--ink);padding:14px 18px;border-radius:8px;font-family:'Archivo Black',sans-serif;font-size:17px;line-height:1.2;transform:rotate(3deg);box-shadow:0 12px 32px rgba(212,175,55,.25)}
 .hero-tag span{font-size:20px;display:block;margin-bottom:2px}
 .marquee-wrap{background:var(--gold);overflow:hidden;padding:16px 0}
 .marquee-track{display:flex;animation:march 28s linear infinite;white-space:nowrap}
@@ -109,138 +109,139 @@ body{font-family:'Manrope',sans-serif;background:#fff;color:#0a0a0a;line-height:
 .benefit-item:hover{background:var(--soft)}
 .benefit-item:nth-child(2n){border-right:none}
 .benefit-item:nth-last-child(-n+2){border-bottom:none}
-.benefit-num{font-family:'Archivo Black',sans-serif;font-size:12px;color:var(--gold);letter-spacing:.1em;margin-bottom:10px}
+.benefit-num{font-family:'Archivo Black',sans-serif;font-size:17px;color:var(--gold);letter-spacing:.1em;margin-bottom:10px}
 .benefit-item h4{font-family:'Archivo Black',sans-serif;font-size:18px;margin-bottom:6px}
-.benefit-item p{font-size:13.5px;color:var(--muted)}
+.benefit-item p{font-size:17px;color:var(--muted)}
 .age-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:all .3s}
 .age-card:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.06)}
 .age-card-img{aspect-ratio:3/2;overflow:hidden;background:var(--ink2)}
 .age-card-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .age-card:hover .age-card-img img{transform:scale(1.06)}
 .age-card-body{padding:26px}
-.age-badge{display:inline-block;background:var(--gold);color:var(--ink);padding:4px 12px;border-radius:999px;font-family:'Archivo Black',sans-serif;font-size:10px;letter-spacing:.12em;margin-bottom:14px}
+.age-badge{display:inline-block;background:var(--gold);color:var(--ink);padding:4px 12px;border-radius:999px;font-family:'Archivo Black',sans-serif;font-size:17px;letter-spacing:.12em;margin-bottom:14px}
 .age-card h3{font-family:'Archivo Black',sans-serif;font-size:26px;letter-spacing:-.02em;margin-bottom:8px}
-.age-card p{font-size:13.5px;color:var(--muted);margin-bottom:16px}
+.age-card p{font-size:17px;color:var(--muted);margin-bottom:16px}
 .age-schedule{list-style:none;border-top:1px solid var(--line);padding-top:14px}
-.age-schedule li{font-size:13px;color:var(--muted);padding:7px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:10px}
+.age-schedule li{font-size:17px;color:var(--muted);padding:7px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .age-schedule li:last-child{border:none}
 .age-schedule li b{color:var(--ink);font-weight:700}
-.age-trial{display:inline-flex;align-items:center;margin-top:16px;font-family:'Archivo',sans-serif;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+.age-trial{display:inline-flex;align-items:center;margin-top:16px;font-family:'Archivo',sans-serif;font-weight:800;font-size:17px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
 .age-trial:hover{color:var(--gold)}
-.trial-alt{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.trial-alt{display:inline-block;margin-top:12px;font-size:17px;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .trial-alt:hover{color:var(--gold)}
 .price-dark .trial-alt,#contact .trial-alt{color:var(--gold-light)}
 .youth-values{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:60px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
 .youth-val{padding:32px 28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .youth-val:nth-child(2n){border-right:none}
 .youth-val:nth-last-child(-n+2){border-bottom:none}
-.youth-val-num{color:var(--gold);font-family:'Archivo Black',sans-serif;font-size:13px;margin-bottom:10px;letter-spacing:.08em}
+.youth-val-num{color:var(--gold);font-family:'Archivo Black',sans-serif;font-size:17px;margin-bottom:10px;letter-spacing:.08em}
 .youth-val h4{font-family:'Archivo Black',sans-serif;font-size:18px;margin-bottom:7px}
-.youth-val p{font-size:13.5px;color:var(--muted)}
+.youth-val p{font-size:17px;color:var(--muted)}
 .modality-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);overflow:hidden;transition:all .3s}
 .modality-card:hover{border-color:var(--gold);background:rgba(212,175,55,.06);transform:translateY(-3px)}
 .modality-img{aspect-ratio:4/3;overflow:hidden;background:#111}
 .modality-img img{width:100%;height:100%;object-fit:cover}
 .modality-body{padding:26px}
-.modality-temp{color:var(--gold-light);font-family:'Archivo',sans-serif;font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.modality-temp{color:var(--gold-light);font-family:'Archivo',sans-serif;font-weight:700;font-size:17px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
 .modality-card h3{font-family:'Archivo Black',sans-serif;font-size:24px;color:#fff;margin-bottom:10px;letter-spacing:-.02em}
-.modality-card p{font-size:13.5px;color:rgba(255,255,255,.6)}
+.modality-card p{font-size:17px;color:rgba(255,255,255,.6)}
 .bath-benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:60px;border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);overflow:hidden}
 .bath-benefit{padding:30px 24px;border-right:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1);transition:background .2s}
 .bath-benefit:hover{background:rgba(255,255,255,.04)}
 .bath-benefit:nth-child(3n){border-right:none}
 .bath-benefit:nth-last-child(-n+3){border-bottom:none}
 .bath-benefit-icon{font-size:24px;margin-bottom:12px}
-.bath-benefit h4{font-family:'Archivo Black',sans-serif;font-size:16px;color:#fff;margin-bottom:6px}
-.bath-benefit p{font-size:13px;color:rgba(255,255,255,.55)}
+.bath-benefit h4{font-family:'Archivo Black',sans-serif;font-size:17px;color:#fff;margin-bottom:6px}
+.bath-benefit p{font-size:17px;color:rgba(255,255,255,.55)}
 .coach-card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:all .3s;background:#fff}
 .coach-card:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,.07)}
 .coach-img{aspect-ratio:4/5;overflow:hidden;background:var(--ink2)}
 .coach-img img{width:100%;height:100%;object-fit:cover;filter:grayscale(15%)}
 .coach-body{padding:22px}
-.coach-role{color:var(--gold);font-family:'Archivo',sans-serif;font-weight:700;font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:5px}
+.coach-role{color:var(--gold);font-family:'Archivo',sans-serif;font-weight:700;font-size:17px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:5px}
 .coach-name{font-family:'Archivo Black',sans-serif;font-size:21px;margin-bottom:10px}
-.coach-bio{font-size:13px;color:var(--muted);line-height:1.55}
+.coach-bio{font-size:17px;color:var(--muted);line-height:1.55}
 .schedule-wrap{background:var(--ink);color:#fff;border-radius:12px;padding:52px;margin-top:50px}
 .sch-legend{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:30px}
-.sch-legend-item{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+.sch-legend-item{display:flex;align-items:center;gap:7px;font-size:17px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.65)}
 .sch-dot{width:10px;height:10px;border-radius:2px;flex-shrink:0}
 .sch-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;border-top:1px solid rgba(255,255,255,.1);padding-top:24px}
 .sch-col{display:flex;flex-direction:column;gap:6px}
-.sch-day{font-family:'Archivo Black',sans-serif;font-size:12px;letter-spacing:.06em;color:rgba(255,255,255,.9);padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:4px}
+.sch-day{font-family:'Archivo Black',sans-serif;font-size:18px;letter-spacing:.06em;color:rgba(255,255,255,.9);padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:4px}
 .cls{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-left:3px solid var(--gold);padding:8px 7px;border-radius:4px;transition:background .2s}
 .cls:hover{background:rgba(255,255,255,.09)}
 .cls.youth{border-left-color:#22c55e}
 .cls.open{border-left-color:#fb923c}
-.cls .ct{font-family:'Archivo',sans-serif;font-weight:800;font-size:11px;color:#fff;margin-bottom:2px}
-.cls .cn{font-size:10px;color:rgba(255,255,255,.6);line-height:1.3}
+.cls .ct{font-family:'Archivo',sans-serif;font-weight:800;font-size:18px;color:#fff;margin-bottom:2px}
+.cls .cn{font-size:17px;color:rgba(255,255,255,.6);line-height:1.3}
 .sch-footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin-top:30px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1)}
-.sch-footer p{font-size:13px;color:rgba(255,255,255,.6);max-width:400px}
+.sch-footer p{font-size:17px;color:rgba(255,255,255,.6);max-width:400px}
 .price-card{border:1px solid var(--line);border-radius:var(--radius);padding:34px 28px;display:flex;flex-direction:column;transition:all .3s;position:relative;background:#fff}
 .price-card:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 20px 48px rgba(0,0,0,.08)}
 .price-card.featured{border-color:var(--gold);background:var(--gold-pale)}
-.featured-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--ink);padding:4px 16px;border-radius:999px;font-family:'Archivo Black',sans-serif;font-size:10px;letter-spacing:.1em;white-space:nowrap}
-.price-category{font-family:'Archivo',sans-serif;font-weight:700;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.featured-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--ink);padding:4px 16px;border-radius:999px;font-family:'Archivo Black',sans-serif;font-size:17px;letter-spacing:.1em;white-space:nowrap}
+.price-category{font-family:'Archivo',sans-serif;font-weight:700;font-size:17px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
 .price-card h3{font-family:'Archivo Black',sans-serif;font-size:20px;margin-bottom:18px;line-height:1.1}
 .price-amount{font-family:'Archivo Black',sans-serif;font-size:48px;line-height:1;letter-spacing:-.03em;margin-bottom:4px}
 .price-amount sup{font-size:22px;vertical-align:top;margin-top:8px}
-.price-note{font-size:12px;color:var(--muted);margin-bottom:24px}
+.price-note{font-size:17px;color:var(--muted);margin-bottom:24px}
 .price-perks{list-style:none;margin-bottom:28px;flex:1}
-.price-perks li{font-size:13.5px;padding:8px 0;border-bottom:1px dashed var(--line);display:flex;gap:9px;align-items:flex-start;color:var(--ink2)}
+.price-perks li{font-size:17px;padding:8px 0;border-bottom:1px dashed var(--line);display:flex;gap:9px;align-items:flex-start;color:var(--ink2)}
 .price-perks li:last-child{border:none}
 .price-perks li::before{content:'✓';color:var(--gold);font-weight:700;flex-shrink:0;margin-top:1px}
 .price-dark{background:var(--ink)!important;border-color:var(--ink)!important}
 .price-dark:hover{border-color:var(--gold)!important}
-.price-disclaimer{font-size:11px;color:var(--muted);margin-top:28px;font-style:italic}
+.price-disclaimer{font-size:17px;color:var(--muted);margin-top:28px;font-style:italic}
 .pricing-also{margin-top:40px;padding:28px 32px;background:var(--soft);border-radius:var(--radius);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .pricing-also h4{font-family:'Archivo Black',sans-serif;font-size:20px;margin-bottom:6px}
-.pricing-also p{font-size:14px;color:var(--muted)}
+.pricing-also p{font-size:17px;color:var(--muted)}
 .hours-list{list-style:none;padding:8px 0}
-.hours-row{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:14px 28px;border-bottom:1px solid rgba(255,255,255,.08);align-items:baseline}
+.hours-row{display:grid;grid-template-columns:minmax(9.5em,max-content) 1fr;gap:16px;padding:14px 28px;border-bottom:1px solid rgba(255,255,255,.08);align-items:baseline}
 .hours-row:last-child{border-bottom:none}
-.hours-day{font-family:'Archivo Black',sans-serif;font-size:13px;color:#fff}
-.hours-time{font-size:12.5px;color:rgba(255,255,255,.7)}
-.hours-note-dim{color:rgba(255,255,255,.4);font-size:11px;font-weight:600}
+.hours-day{font-family:'Archivo Black',sans-serif;font-size:17px;color:#fff}
+.hours-time{font-size:17px;color:rgba(255,255,255,.7)}
+.hours-note-dim{color:rgba(255,255,255,.4);font-size:17px;font-weight:600}
 .stars-row{display:flex;gap:3px;margin-bottom:16px}
 .stars-row svg{width:16px;height:16px}
 .testi-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;display:flex;flex-direction:column;transition:all .3s}
 .testi-card:hover{border-color:var(--gold);transform:translateY(-2px)}
-.testi-quote{font-size:15px;line-height:1.65;color:var(--ink2);flex:1;margin-bottom:22px;font-style:italic}
+.testi-quote{font-size:17px;line-height:1.65;color:var(--ink2);flex:1;margin-bottom:22px;font-style:italic}
 .testi-attr{border-top:1px solid var(--line);padding-top:18px}
-.testi-name{font-family:'Archivo Black',sans-serif;font-size:14px}
-.testi-name small{display:block;font-family:'Manrope',sans-serif;font-weight:500;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.testi-name{font-family:'Archivo Black',sans-serif;font-size:17px}
+.testi-name small{display:block;font-family:'Manrope',sans-serif;font-weight:500;font-size:17px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:3px}
 .google-pill{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px 8px 12px;margin-bottom:28px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
-.g-circle{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,#ea4335 0%,#fbbc05 33%,#34a853 66%,#4285f4 100%);display:grid;place-items:center;font-family:'Arial',sans-serif;font-weight:900;font-size:12px;color:#fff;flex-shrink:0}
-.gr-text{font-size:13px;font-weight:700;color:var(--ink)}
+.g-circle{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#ea4335 0%,#fbbc05 33%,#34a853 66%,#4285f4 100%);display:grid;place-items:center;font-family:'Arial',sans-serif;font-weight:900;font-size:17px;color:#fff;flex-shrink:0}
+.gr-text{font-size:17px;font-weight:700;color:var(--ink)}
 .gr-text span{color:var(--muted);font-weight:400}
-.faq-group-label{font-family:'Archivo Black',sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid var(--gold)}
+.faq-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;align-items:start;margin-top:50px}
+.faq-group-label{font-family:'Archivo Black',sans-serif;font-size:17px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid var(--gold)}
 .faq-item{border-bottom:1px solid var(--line)}
-.faq-q{width:100%;background:none;border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;text-align:left;font-family:'Archivo',sans-serif;font-weight:700;font-size:14px;color:var(--ink);line-height:1.4;transition:color .2s}
+.faq-q{width:100%;background:none;border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;text-align:left;font-family:'Archivo',sans-serif;font-weight:700;font-size:17px;color:var(--ink);line-height:1.4;transition:color .2s}
 .faq-q:hover{color:var(--gold)}
 .faq-icon{font-size:20px;font-weight:300;color:var(--gold);flex-shrink:0;transition:transform .3s;line-height:1}
 .faq-q.open .faq-icon{transform:rotate(45deg)}
 .faq-a{display:none;padding:0 0 16px}
 .faq-a.open{display:block}
-.faq-a p{font-size:13.5px;color:var(--muted);line-height:1.65}
+.faq-a p{font-size:17px;color:var(--muted);line-height:1.65}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:rgba(255,255,255,.1);border-radius:var(--radius);overflow:hidden;margin:50px 0}
 .contact-item{background:rgba(255,255,255,.03);padding:32px 24px;text-align:center}
-.contact-item .ci-label{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
-.contact-item h4{font-family:'Archivo Black',sans-serif;font-size:16px;color:#fff;margin-bottom:6px}
-.contact-item p,.contact-item a{font-size:13.5px;color:rgba(255,255,255,.6);text-decoration:none}
+.contact-item .ci-label{font-size:17px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.contact-item h4{font-family:'Archivo Black',sans-serif;font-size:17px;color:#fff;margin-bottom:6px}
+.contact-item p,.contact-item a{font-size:17px;color:rgba(255,255,255,.6);text-decoration:none}
 .contact-item a:hover{color:var(--gold)}
 footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50px 28px 28px}
 .footer-inner{max-width:1240px;margin:0 auto}
 .footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.07)}
-.footer-brand p{color:rgba(255,255,255,.5);font-size:13.5px;margin-top:14px;max-width:320px}
+.footer-brand p{color:rgba(255,255,255,.5);font-size:17px;margin-top:14px;max-width:320px}
 .footer-logo{font-family:'Archivo Black',sans-serif;font-size:20px;color:#fff;letter-spacing:.03em}
 .footer-logo span{color:var(--gold)}
-.footer-col h5{font-family:'Archivo',sans-serif;font-weight:700;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.footer-col h5{font-family:'Archivo',sans-serif;font-weight:700;font-size:17px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
 .footer-col ul{list-style:none}
 .footer-col li{margin-bottom:9px}
-.footer-col a{color:rgba(255,255,255,.6);text-decoration:none;font-size:13px;cursor:pointer;transition:color .2s}
+.footer-col a{color:rgba(255,255,255,.6);text-decoration:none;font-size:17px;cursor:pointer;transition:color .2s}
 .footer-col a:hover{color:var(--gold)}
 .footer-bottom{padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
-.footer-bottom p{color:rgba(255,255,255,.35);font-size:12px}
+.footer-bottom p{color:rgba(255,255,255,.35);font-size:17px}
 .socials{display:flex;gap:8px}
 .soc{width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.15);display:grid;place-items:center;color:rgba(255,255,255,.7);text-decoration:none;transition:all .2s}
 .soc:hover{background:var(--gold);color:var(--ink);border-color:var(--gold)}
@@ -256,6 +257,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
   .sch-day{width:100%}
   .cls{flex:0 0 calc(50% - 3px)}
   .contact-grid{grid-template-columns:1fr}
+  .faq-grid{grid-template-columns:1fr;gap:28px}
   .footer-top{grid-template-columns:1fr 1fr}
   .section{padding:70px 20px}
   .schedule-wrap{padding:28px 20px}
@@ -268,9 +270,12 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
   .bath-benefits,.benefits-grid{grid-template-columns:1fr}
   .footer-top{grid-template-columns:1fr}
   .cls{flex:0 0 100%}
+  .cls .ct{font-size:20px}
+  .cls .cn{font-size:18px}
   .hero-stats{flex-wrap:wrap;gap:20px}
   .hero-inner{padding:100px 20px 60px}
   .hero-img-wrap{max-width:min(420px,calc(100vw - 40px))}
+  .hours-row{grid-template-columns:1fr;gap:4px}
 }
 </style>
 </head>
@@ -314,7 +319,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
   <div class="hero-bg"></div>
   <div class="hero-inner">
     <div class="fade-up">
-      <div class="hero-label"><span class="dot"></span><span class="label" style="font-size:10px;letter-spacing:.18em;color:inherit">Enrolling Now · Free Trial Class</span></div>
+      <div class="hero-label"><span class="dot"></span><span class="label" style="font-size:17px;letter-spacing:.18em;color:inherit">Enrolling Now · Free Trial Class</span></div>
       <h1 style="margin-bottom:28px;">
         <span style="font-family:'Archivo Black',sans-serif;font-size:clamp(52px,9vw,120px);letter-spacing:-.03em;line-height:.9;color:#fff;display:block;">Stronger body.</span>
         <span style="font-family:'Archivo',sans-serif;font-weight:400;font-style:italic;font-size:clamp(44px,7.5vw,100px);letter-spacing:-.02em;line-height:.95;color:rgba(255,255,255,.9);display:block;margin-top:8px;">Sharper mind.</span>
@@ -325,7 +330,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
         <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/">Try a Free Class →</a>
         <a class="btn btn-outline-white" href="https://book.zen-jiujitsu.com/trials">Try the Bathhouse →</a>
       </div>
-      <p style="font-size:12.5px;color:rgba(255,255,255,.6);letter-spacing:.02em;margin-bottom:46px;">First class free · Memberships for Jiu-Jitsu, Jiu-Jitsu + bathhouse, or bathhouse only · No long-term contracts</p>
+      <p style="font-size:17px;color:rgba(255,255,255,.6);letter-spacing:.02em;margin-bottom:46px;">First class free · Memberships for Jiu-Jitsu, Jiu-Jitsu + bathhouse, or bathhouse only · No long-term contracts</p>
       <div class="hero-stats">
         <div class="hero-stat"><div class="n">3</div><div class="l">Expert Black Belt Instructors</div></div>
         <div class="hero-stat"><div class="n">All</div><div class="l">Skill Levels Welcome</div></div>
@@ -343,7 +348,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
             <source src="https://zenjiujitsu.github.io/zen-jiujitsu.com/ZJJ-Video-Ad-001.mp4" type="video/mp4"/>
           </video>
           <div style="position:absolute;top:10px;left:12px;z-index:2;">
-            <span style="font-family:'Archivo Black',sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);">Jiu-Jitsu</span>
+            <span style="font-family:'Archivo Black',sans-serif;font-size:17px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);">Jiu-Jitsu</span>
           </div>
           <!-- Mute button — left video only -->
           <button id="muteBtn" onclick="toggleMute()" style="position:absolute;bottom:10px;left:12px;z-index:3;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.3);border-radius:999px;width:36px;height:36px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s;backdrop-filter:blur(4px);" title="Toggle sound">
@@ -366,7 +371,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
             <source src="https://zenjiujitsu.github.io/zen-jiujitsu.com/Bathhouse-V-001.mp4" type="video/mp4"/>
           </video>
           <div style="position:absolute;top:10px;left:12px;z-index:2;">
-            <span style="font-family:'Archivo Black',sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);">Outdoor Bathhouse</span>
+            <span style="font-family:'Archivo Black',sans-serif;font-size:17px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);">Outdoor Bathhouse</span>
           </div>
         </div>
       </div>
@@ -474,7 +479,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
     </div>
     <div style="text-align:center;margin-top:44px;" class="fade-up">
       <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/">Book a Free Youth Class →</a>
-      <p style="font-size:13px;color:var(--muted);margin-top:12px;font-style:italic;">First class free</p>
+      <p style="font-size:17px;color:var(--muted);margin-top:12px;font-style:italic;">First class free</p>
       <a class="trial-alt" href="https://book.zen-jiujitsu.com/trials">Two-week trial →</a>
     </div>
   </div>
@@ -489,7 +494,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
         <span class="label eyebrow" style="color:var(--gold-light);">/ 03 · The Zen Outdoor Bathhouse</span>
         <h2 class="display section-title" style="color:#fff;">Hot. Cold.<br/>Reset.</h2>
         <p class="section-body" style="color:rgba(255,255,255,.65);">An outdoor contrast therapy space available year-round in Huntington Village — the only outdoor bathhouse recovery experience on Long Island. Cold plunge, infrared sauna, and hot tub, proven tools that reduce inflammation, improve sleep, and sharpen everything between your ears.</p>
-        <p style="margin-top:18px;font-size:15px;color:#fff;font-weight:600;line-height:1.5;">No jiu-jitsu required. <span style="color:var(--gold-light);">The bathhouse has its own monthly memberships available</span> — plus day passes and session packs. Come just to recover.</p>
+        <p style="margin-top:18px;font-size:17px;color:#fff;font-weight:600;line-height:1.5;">No jiu-jitsu required. <span style="color:var(--gold-light);">The bathhouse has its own monthly memberships available</span> — plus day passes and session packs. Come just to recover.</p>
       </div>
       <!-- Portrait video — natural 9:16 ratio, no stretching -->
       <div style="width:240px;flex-shrink:0;" class="fade-right">
@@ -527,7 +532,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
       <a class="btn btn-outline-white" href="#pricing">Bathhouse Memberships →</a>
       <a class="btn btn-outline-white" href="https://book.zen-jiujitsu.com/book-online">Book a Single Session →</a>
     </div>
-    <p style="text-align:center;font-size:13px;color:rgba(255,255,255,.45);margin-top:14px;font-style:italic;">By appointment · Open 7 days · Subscription members get priority access</p>
+    <p style="text-align:center;font-size:17px;color:rgba(255,255,255,.45);margin-top:14px;font-style:italic;">By appointment · Open 7 days · Subscription members get priority access</p>
   </div>
 </section>
 
@@ -629,7 +634,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
       <p class="section-body">Try it first, then we'll find the right plan together. Flexible memberships, no long-term contracts, and drop-in options whenever you need them.</p>
     </div>
     <div style="margin-top:56px;margin-bottom:16px;" class="fade-up">
-      <span class="label" style="color:var(--gold);font-size:11px;">🥋 Jiu-Jitsu</span>
+      <span class="label" style="color:var(--gold);font-size:17px;">🥋 Jiu-Jitsu</span>
     </div>
     <div class="grid3 fade-up">
       <div class="price-card">
@@ -662,7 +667,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
       <div class="price-card price-dark">
         <div class="price-category" style="color:var(--gold);">Membership</div>
         <h3 style="color:#fff;">Monthly Plans</h3>
-        <div class="price-amount" style="color:#fff;font-size:34px;line-height:1.2;">$109<span style="font-size:18px;font-family:'Manrope',sans-serif;font-weight:400;color:rgba(255,255,255,.5);">–$289</span><span style="font-size:16px;font-family:'Manrope',sans-serif;font-weight:400;color:rgba(255,255,255,.5);">/mo</span></div>
+        <div class="price-amount" style="color:#fff;font-size:34px;line-height:1.2;">$109<span style="font-size:18px;font-family:'Manrope',sans-serif;font-weight:400;color:rgba(255,255,255,.5);">–$289</span><span style="font-size:17px;font-family:'Manrope',sans-serif;font-weight:400;color:rgba(255,255,255,.5);">/mo</span></div>
         <div class="price-note" style="color:rgba(255,255,255,.5);">Based on frequency &amp; services included</div>
         <ul class="price-perks">
           <li style="color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.1);">4x, 8x/month or unlimited classes</li>
@@ -671,12 +676,12 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
           <li style="color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.1);">No long-term contracts</li>
         </ul>
         <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/">Try a Free Class First →</a>
-        <p style="font-size:11px;color:rgba(255,255,255,.35);margin-top:10px;font-style:italic;text-align:center;">We'll find the right plan together after your trial</p>
+        <p style="font-size:17px;color:rgba(255,255,255,.35);margin-top:10px;font-style:italic;text-align:center;">We'll find the right plan together after your trial</p>
         <a class="trial-alt" style="text-align:center;align-self:center;" href="https://book.zen-jiujitsu.com/trials">Two-week trial →</a>
       </div>
     </div>
     <div style="margin-top:56px;margin-bottom:16px;" class="fade-up">
-      <span class="label" style="color:var(--gold);font-size:11px;">♨️ Bathhouse</span>
+      <span class="label" style="color:var(--gold);font-size:17px;">♨️ Bathhouse</span>
     </div>
     <div class="grid3 fade-up">
       <div class="price-card">
@@ -695,7 +700,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
         <span class="featured-badge">Best Value</span>
         <div class="price-category">Bathhouse · Packs</div>
         <h3>Session Packs</h3>
-        <div class="price-amount" style="font-size:34px;line-height:1.2;">$195<span style="font-size:16px;font-family:'Manrope',sans-serif;font-weight:400;color:var(--muted);"> / 5-pack</span></div>
+        <div class="price-amount" style="font-size:34px;line-height:1.2;">$195<span style="font-size:17px;font-family:'Manrope',sans-serif;font-weight:400;color:var(--muted);"> / 5-pack</span></div>
         <div class="price-note">Or $340 for 10-pack · Best per-visit rate</div>
         <ul class="price-perks">
           <li><b>5-Pack $195</b> — Buy 4, get 1 free · $39/visit · Valid 4 months</li>
@@ -708,7 +713,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
       <div class="price-card price-dark">
         <div class="price-category" style="color:var(--gold);">Bathhouse · Membership</div>
         <h3 style="color:#fff;">Monthly Plan</h3>
-        <div class="price-amount" style="color:#fff;font-size:34px;line-height:1.2;">$109<span style="font-size:18px;font-family:'Manrope',sans-serif;font-weight:400;color:rgba(255,255,255,.5);">–$189</span><span style="font-size:16px;font-family:'Manrope',sans-serif;font-weight:400;color:rgba(255,255,255,.5);">/mo</span></div>
+        <div class="price-amount" style="color:#fff;font-size:34px;line-height:1.2;">$109<span style="font-size:18px;font-family:'Manrope',sans-serif;font-weight:400;color:rgba(255,255,255,.5);">–$189</span><span style="font-size:17px;font-family:'Manrope',sans-serif;font-weight:400;color:rgba(255,255,255,.5);">/mo</span></div>
         <div class="price-note" style="color:rgba(255,255,255,.5);">4x/month or unlimited access</div>
         <ul class="price-perks">
           <li style="color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.1);">No jiu-jitsu membership required</li>
@@ -719,7 +724,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
           <li style="color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.1);">No long-term contracts</li>
         </ul>
         <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/book-online">Book a Session →</a>
-        <p style="font-size:11px;color:rgba(255,255,255,.35);margin-top:10px;font-style:italic;text-align:center;">Try it once, we'll find the right plan together</p>
+        <p style="font-size:17px;color:rgba(255,255,255,.35);margin-top:10px;font-style:italic;text-align:center;">Try it once, we'll find the right plan together</p>
       </div>
     </div>
     <p class="price-disclaimer fade-up">Memberships auto-renew monthly and can be cancelled anytime. Day passes and bathhouse packs are one-time purchases. Sessions do not carry over beyond validity period. Prices subject to change.</p>
@@ -746,7 +751,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
       <div class="fade-right">
         <div style="background:var(--ink);border-radius:var(--radius);overflow:hidden;">
           <div style="padding:10px 28px 14px;background:var(--gold);">
-            <span class="label" style="font-size:10px;color:var(--ink);letter-spacing:.18em;">Hours of Operation</span>
+            <span class="label" style="font-size:17px;color:var(--ink);letter-spacing:.18em;">Hours of Operation</span>
           </div>
           <ul class="hours-list">
             <li class="hours-row"><span class="hours-day">Monday</span><span class="hours-time">5pm – 8pm</span></li>
@@ -803,7 +808,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
       <h2 class="display section-title">Questions we<br/>hear all the time.</h2>
       <p class="section-body">No experience needed. No judgment. Just honest answers to help you take the first step.</p>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px;align-items:start;margin-top:50px;" class="fade-up">
+    <div class="faq-grid fade-up">
       <div class="faq-group">
         <div class="faq-group-label">Jiu-Jitsu</div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do I need any experience to start?<span class="faq-icon">+</span></button><div class="faq-a"><p>None whatsoever. Everyone at Zen started as a beginner. Our adult intro during Saturday Open Mat is specifically designed for people walking in for the first time.</p></div></div>
@@ -833,7 +838,7 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
       </div>
     </div>
     <div style="text-align:center;margin-top:50px;" class="fade-up">
-      <p style="font-size:15px;color:var(--muted);margin-bottom:18px;">Still have questions? We'd love to hear from you.</p>
+      <p style="font-size:17px;color:var(--muted);margin-bottom:18px;">Still have questions? We'd love to hear from you.</p>
       <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
         <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/contact-us">Email Us →</a>
         <a class="btn btn-outline" href="https://book.zen-jiujitsu.com/faq">Full FAQ on Our Site</a>
@@ -851,10 +856,10 @@ footer{background:#050505;border-top:1px solid rgba(255,255,255,.07);padding:50p
       <a class="btn btn-gold" href="https://book.zen-jiujitsu.com/">Try a Free Class →</a>
       <a class="btn btn-outline-white" href="#pricing">View Pricing</a>
     </div>
-    <p style="font-size:13px;color:rgba(255,255,255,.45);margin-top:20px;font-style:italic;" class="fade-up">First class free</p>
+    <p style="font-size:17px;color:rgba(255,255,255,.45);margin-top:20px;font-style:italic;" class="fade-up">First class free</p>
     <a class="trial-alt fade-up" href="https://book.zen-jiujitsu.com/trials">Two-week trial →</a>
     <div class="contact-grid fade-up">
-      <div class="contact-item"><div class="ci-label">Location</div><h4>278 Main Street</h4><p>Huntington, NY 11743<br/>In the heart of Huntington Village</p><a href="https://maps.google.com/?q=278+Main+St+Huntington+NY+11743" style="display:inline-block;margin-top:10px;color:var(--gold);font-size:13px;font-weight:700;">Get Directions →</a></div>
+      <div class="contact-item"><div class="ci-label">Location</div><h4>278 Main Street</h4><p>Huntington, NY 11743<br/>In the heart of Huntington Village</p><a href="https://maps.google.com/?q=278+Main+St+Huntington+NY+11743" style="display:inline-block;margin-top:10px;color:var(--gold);font-size:17px;font-weight:700;">Get Directions →</a></div>
       <div class="contact-item"><div class="ci-label">Contact</div><h4>Reach Out</h4><a href="tel:6318182223">(631) 818-2223</a><br/><a href="mailto:careteam@zen-jiujitsu.com">careteam@zen-jiujitsu.com</a></div>
       <div class="contact-item"><div class="ci-label">Online</div><h4>Book & Manage</h4><a href="https://book.zen-jiujitsu.com/book-online">Book a class or session</a><br/><a href="https://book.zen-jiujitsu.com/contact-us">Contact us for details on plans and packages</a><br/><a href="https://book.zen-jiujitsu.com/faq">FAQ</a></div>
     </div>
