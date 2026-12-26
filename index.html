@@ -40,11 +40,11 @@ body{font-family:'Manrope',sans-serif;background:#fff;color:#0a0a0a;font-size:17
 .display{font-family:'Archivo Black',sans-serif;letter-spacing:-0.03em;line-height:.95}
 .label{font-family:'Archivo',sans-serif;font-weight:700;font-size:17px;letter-spacing:.2em;text-transform:uppercase}
 #nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,10,10,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
-.nav-inner{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;padding:6px 28px}
-.nav-logo{display:flex;align-items:center;text-decoration:none}
+.nav-inner{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:nowrap;gap:16px;padding:6px 28px}
+.nav-logo{display:flex;align-items:center;flex-shrink:0;text-decoration:none}
 .nav-logo img{height:68px;width:auto;display:block;margin:-6px 0}
-.nav-links{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:12px 18px}
-.nav-link{color:rgba(255,255,255,.75);text-decoration:none;font-size:17px;font-weight:600;transition:color .2s;cursor:pointer}
+.nav-links{display:flex;align-items:center;flex-wrap:nowrap;justify-content:flex-end;gap:10px 14px;min-width:0}
+.nav-link{color:rgba(255,255,255,.75);text-decoration:none;font-size:17px;font-weight:600;line-height:1.15;text-align:center;white-space:normal;transition:color .2s;cursor:pointer}
 .nav-link:hover,.nav-link.active-link{color:var(--gold)}
 .nav-cta{background:var(--gold);color:var(--ink);padding:10px 20px;border-radius:999px;font-family:'Archivo',sans-serif;font-weight:800;font-size:17px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap;transition:all .2s}
 .nav-cta:hover{background:#fff;color:var(--ink);transform:translateY(-1px)}
