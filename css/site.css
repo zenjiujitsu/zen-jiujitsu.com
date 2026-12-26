@@ -53,7 +53,7 @@ body{font-family:'Manrope',sans-serif;background:#fff;color:#0a0a0a;font-size:17
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
 .hero-sub{font-size:18px;color:rgba(255,255,255,.65);max-width:480px;margin-bottom:36px;font-weight:400}
 .hero-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(56px,9vw,108px);letter-spacing:.04em;line-height:.92;color:#0a0a0a;background:#d4af37;display:inline-block;padding:8px 16px;margin:0 0 18px}
-.hero-support{font-size:18px;color:#fff;max-width:520px;margin:0 0 12px;font-weight:600;line-height:1.45}
+.hero-support,h1.hero-support{font-family:'Manrope',sans-serif;font-size:18px;color:#fff;max-width:520px;margin:0 0 12px;font-weight:600;line-height:1.45}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:50px}
 .hero-stats{display:flex;gap:36px;padding-top:32px;border-top:1px solid rgba(255,255,255,.1)}
 .hero-stat .n{font-family:'Archivo Black',sans-serif;font-size:28px;color:#fff;line-height:1}
